@@ -76,7 +76,7 @@
                                     @if (auth()->user()->email_verification_status == 1)
                                         <button type="button" class="zBtn-one active">{{ __('Verified') }}</button>
                                     @else
-                                        <a href="{{ route('email.verify', auth()->user()->verify_token) }}"
+                                        <a href="{{ route('email.verify', auth()->user()->verify_token ?? '0') }}"
                                            class="zBtn-one">{{ __('Verify') }}</a>
                                     @endif
                                 </li>
